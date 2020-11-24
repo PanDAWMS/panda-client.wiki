@@ -32,5 +32,9 @@ jupyter lab
 JupyterLab will open automatically in your browser.
 You may access JupyterLab by entering the local notebook server’s [URL](http://localhost:8888/lab) into the browser.
 
-#### [Installation of panda-client](https://nbviewer.jupyter.org/github/PanDAWMS/panda-client/blob/master/notebooks/installation.ipynb)
-#### [Running on Jupyter](https://nbviewer.jupyter.org/github/PanDAWMS/panda-client/blob/master/notebooks/run.ipynb)
+Hereafter all procedures should be done in Jupyter notebook.
+
+## Notebooks 
+
+1. [Installation of panda-client](https://nbviewer.jupyter.org/github/PanDAWMS/panda-client/blob/master/notebooks/installation.ipynb)
+1. [Running on Jupyter](https://nbviewer.jupyter.org/github/PanDAWMS/panda-client/blob/master/notebooks/run.ipynb)
