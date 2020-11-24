@@ -12,3 +12,12 @@ Here is an example with macOS Big Sur, Python 3.9, venv, JupyterLab, and pip.
 1. Download macOS 64-bit installer from [python 3.9.0 download page](https://www.python.org/downloads/release/python-390/) and double-click the pkg file.
 
 1. Go to Applications &rarr; Python 3.9 and double-click Install `Certificates.command` to install trusted root certificates.
+
+```python
+import sys
+!{sys.executable} -m pip install panda-client
+```
+
+```python
+%run panda_setup.py
+```
