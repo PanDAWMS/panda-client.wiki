@@ -36,5 +36,10 @@ import sys
 ```
 
 ```python
+import sys
+!cp {sys.exec_prefix}/etc/panda/panda_setup.example.py panda_setup.py
+```
+
+```python
 %run panda_setup.py
 ```
