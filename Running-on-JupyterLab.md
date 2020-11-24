@@ -23,6 +23,9 @@ cd ~/mywork
 ```
 pip install jupyterlab
 ```
+
+Now you can install panda-client on JupyterLab.
+
 5. Start JupyterLab
 ```
 jupyter lab
@@ -30,16 +33,19 @@ jupyter lab
 JupyterLab will open automatically in your browser.
 You may access JupyterLab by entering the local notebook server’s [URL](http://localhost:8888/lab) into the browser. 
 
+6. Launch a notebook and install panda-client.
 ```python
 import sys
 !{sys.executable} -m pip install panda-client
 ```
-
+7. Copy the setup file and modify it if necessary.
 ```python
 import sys
 !cp {sys.exec_prefix}/etc/panda/panda_setup.example.py panda_setup.py
 ```
 
+## Using panda-client API
+To use panda-client API in your Jubyter notebook, you need to set it up first.
 ```python
 %run panda_setup.py
 ```
