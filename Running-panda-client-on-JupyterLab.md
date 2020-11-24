@@ -1,5 +1,5 @@
 ## Introduction
-This page explains how to install panda-client in JupyterLab to submit/manage analysis jobs on PanDA.
+This page explains how to submit/manage analysis jobs on PanDA using JupyterLab.
 
 ## Preparation
 First, you need to set up Python 3 and JupyterLab on your computer.
