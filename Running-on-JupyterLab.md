@@ -45,7 +45,7 @@ import sys
 ```
 
 ## Using panda-client API
-To use panda-client API in your Jubyter notebook, you need to set it up first.
+To use panda-client API in your notebook, you need to set it up first.
 ```python
 %run panda_setup.py
 ```
