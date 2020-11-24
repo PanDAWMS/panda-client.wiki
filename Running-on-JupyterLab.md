@@ -11,7 +11,7 @@ Here is an example with macOS X Big Sur, Python 3.9, venv, JupyterLab, and pip.
 
 1. Download macOS 64-bit installer from [python 3.9.0 download page](https://www.python.org/downloads/release/python-390/) and double-click the pkg file.
 
-1. In Finder, go to Applications &rarr; Python 3.9 and double-click =Install Certificates.command` to install trusted root certificates.
+1. In Finder, go to Applications &rarr; Python 3.9 and double-click `Install Certificates.command` to install trusted root certificates.
 
 1. Open a Terminal and make a virtual environment.
 ```
