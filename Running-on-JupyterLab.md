@@ -26,8 +26,10 @@ pip install jupyterlab
 
 Now you can install panda-client on JupyterLab.
 
-5. Start JupyterLab
+5. Start JupyterLab in a subdirectory.
 ```
+mkdir jupyter_home
+cd jupyter_home
 jupyter lab
 ```
 JupyterLab will open automatically in your browser.
