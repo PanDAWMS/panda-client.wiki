@@ -13,6 +13,23 @@ Here is an example with macOS Big Sur, Python 3.9, venv, JupyterLab, and pip.
 
 1. Go to Applications &rarr; Python 3.9 and double-click Install `Certificates.command` to install trusted root certificates.
 
+1. Open a Terminal and make a virtual environment.
+```
+python3 -m venv ~/mywork
+cd ~/mywork
+. bin/activate
+```
+4. Install JupyterLab via pip.
+```
+pip install jupyterlab
+```
+5. Start JupyterLab
+```
+jupyter lab
+```
+JupyterLab will open automatically in your browser.
+You may access JupyterLab by entering the local notebook server’s [URL](http://localhost:8888/lab) into the browser. 
+
 ```python
 import sys
 !{sys.executable} -m pip install panda-client
