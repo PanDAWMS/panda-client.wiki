@@ -37,4 +37,5 @@ You should do hereafter all procedures in Jupyter notebook.
 ## Table of contents
 
 ### 1. Installation of panda-client [[notebook](https://nbviewer.jupyter.org/github/PanDAWMS/panda-client/blob/master/notebooks/installation.ipynb)]
-### 2. Running on Jupyter [[notebook](https://nbviewer.jupyter.org/github/PanDAWMS/panda-client/blob/master/notebooks/run.ipynb)]
+### 2. Setup [[notebook](https://nbviewer.jupyter.org/github/PanDAWMS/panda-client/blob/master/notebooks/setup.ipynb)]
+### 3. Running on Jupyter [[notebook](https://nbviewer.jupyter.org/github/PanDAWMS/panda-client/blob/master/notebooks/run.ipynb)]
