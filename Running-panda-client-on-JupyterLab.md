@@ -34,7 +34,7 @@ You may access JupyterLab by entering the local notebook server’s [URL](http:/
 
 You should do hereafter all procedures in Jupyter notebook.
 
-## Notebooks 
+## Table of contents
 
 1. [Installation of panda-client](https://nbviewer.jupyter.org/github/PanDAWMS/panda-client/blob/master/notebooks/installation.ipynb)
 1. [Running on Jupyter](https://nbviewer.jupyter.org/github/PanDAWMS/panda-client/blob/master/notebooks/run.ipynb)
