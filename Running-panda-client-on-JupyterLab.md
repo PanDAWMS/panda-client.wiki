@@ -32,7 +32,7 @@ jupyter lab
 JupyterLab will open automatically in your browser.
 You may access JupyterLab by entering the local notebook server’s [URL](http://localhost:8888/lab) into the browser.
 
-Hereafter all procedures should be done in Jupyter notebook.
+You should do hereafter all procedures in Jupyter notebook.
 
 ## Notebooks 
 
