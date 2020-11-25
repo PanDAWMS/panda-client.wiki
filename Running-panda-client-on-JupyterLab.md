@@ -2,10 +2,10 @@
 This page explains how to submit/manage analysis jobs on PanDA using JupyterLab.
 
 ## Preparation
-First, you need Python 3 and JupyterLab on your computer.
+First, you need Python 3 and JupyterLab.
 [Downloading Python](https://wiki.python.org/moin/BeginnersGuide/Download) and
 [JupyterLab installation guide](https://jupyterlab.readthedocs.io/en/stable/getting_started/installation.html)
-would help if you have to install them by yourself.
+would help if you have to install them by yourself on your computer.
 
 Here is an example of setup procedures with macOS X Big Sur, Python 3.9, venv, JupyterLab, and pip.
 
