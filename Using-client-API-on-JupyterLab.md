@@ -38,4 +38,4 @@ You should do hereafter all procedures in Jupyter notebook.
 
 ### 1. Installation of panda-client [[notebook](https://github.com/PanDAWMS/panda-client/blob/master/notebooks/installation.ipynb)]
 ### 2. Setup [[notebook](https://github.com/PanDAWMS/panda-client/blob/master/notebooks/setup.ipynb)]
-### 3. Running on Jupyter [[notebook](https://github.com/PanDAWMS/panda-client/blob/master/notebooks/run.ipynb)]
+### 3. Using client API [[notebook](https://github.com/PanDAWMS/panda-client/blob/master/notebooks/run.ipynb)]
