@@ -1,5 +1,5 @@
 ## Introduction
-This page explains how to submit/manage analysis jobs on PanDA using JupyterLab.
+This page explains how to submit/manage analysis on PanDA using JupyterLab.
 
 ### 0. Preparation
 First, you need Python 3 and JupyterLab.
