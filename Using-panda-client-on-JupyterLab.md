@@ -15,19 +15,19 @@ Here is an example of setup procedures with macOS X Big Sur, Python 3.9, venv, J
 
 1. Open a Terminal and make a virtual environment.
 ```
-python3 -m venv ~/mywork
-cd ~/mywork
-. bin/activate
+$ python3 -m venv ~/mywork
+$ cd ~/mywork
+$ . bin/activate
 ```
 4. Install JupyterLab via pip.
 ```
-pip install jupyterlab
+$ pip install jupyterlab
 ```
 5. Start JupyterLab in a subdirectory.
 ```
-mkdir jupyter_home
-cd jupyter_home
-jupyter lab
+$ mkdir jupyter_home
+$ cd jupyter_home
+$ jupyter lab
 ```
 JupyterLab will open automatically in your browser.
 You may access JupyterLab by entering the local notebook server’s [URL](http://localhost:8888/lab) into the browser.
